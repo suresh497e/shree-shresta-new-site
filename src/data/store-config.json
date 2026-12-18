@@ -1,0 +1,11 @@
+{
+  "banner": {
+    "text": "🌿 Welcome to Shree Shresta!\nWood-pressed oils, ghee, millets & natural foods\nHealth begins with the oil you choose 🌿",
+    "enabled": true
+  },
+  "offers": [],
+  "welcomePopup": {
+    "imageUrl": "",
+    "enabled": false
+  }
+}
